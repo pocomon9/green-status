@@ -1796,7 +1796,7 @@
     "userReferralCode": "NEON-71F63E20",
     "referredBy": "NEON-E7CC880D",
     "createdAt": 1794998780043,
-    "lastLoginAt": 1795958086844,
+    "lastLoginAt": 1795958089772,
     "playerState": {
       "id": "usr_71f63e2038a30959",
       "name": "Dhruv11",
@@ -1810,7 +1810,7 @@
       "ageDays": 1,
       "maritalStatus": "Single",
       "networth": 150,
-      "money": 8080,
+      "money": 8480,
       "bankMoney": 0,
       "points": 0,
       "missionCredits": 27,
@@ -3229,19 +3229,19 @@
       "totalFinesPaid": 0,
       "isSleeping": false,
       "sleepRemainingSeconds": 0,
-      "stateHash": "0b053d822af283c556b2d21a87d229a9842505a445a14385ad621d4d5c5c3a45",
-      "lastSaveTimestamp": 1795958086844,
+      "stateHash": "821ea195010d86c8c25e9f93230bf941ce9d2c5a4b7565af1c98e067cd24191a",
+      "lastSaveTimestamp": 1795958089772,
       "hasUnsavedActions": false,
       "lastDailyMissionsDate": "2026-11-29",
       "lastWeeklyMissionsWeek": "2026-W49",
       "lastMonthlyMissionsMonth": "2026-11",
       "isAwakened": false
     },
-    "money": 8080,
+    "money": 8480,
     "sparks": 3662,
     "level": 1,
     "rank": "#1 Neon Operative",
-    "lastSaveAt": 1795958086844
+    "lastSaveAt": 1795958089772
   },
   "qa_recruiter_e2e@neon.city": {
     "userId": "usr_6d0028a927ff78d2",
