@@ -1796,7 +1796,7 @@
     "userReferralCode": "NEON-71F63E20",
     "referredBy": "NEON-E7CC880D",
     "createdAt": 1794998780043,
-    "lastLoginAt": 1795957866584,
+    "lastLoginAt": 1795957869765,
     "playerState": {
       "id": "usr_71f63e2038a30959",
       "name": "Dhruv11",
@@ -1822,7 +1822,7 @@
       "maxNerve": 10,
       "happy": 100,
       "maxHappy": 100,
-      "food": 18,
+      "food": 17,
       "maxFood": 100,
       "chain": 0,
       "maxChain": 10,
@@ -3115,10 +3115,10 @@
       "dailyWheelSpinsAvailable": 1,
       "lastWheelSpinTimestamp": 0,
       "soundEnabled": true,
-      "dreamPoints": 1264,
+      "dreamPoints": 1286,
       "dreamMultiplier": 1,
       "totalTaps": 246,
-      "tapStamina": 81,
+      "tapStamina": 91,
       "maxTapStamina": 100,
       "dreamCards": {
         "card_photosynthesis": 4,
@@ -3229,8 +3229,8 @@
       "totalFinesPaid": 0,
       "isSleeping": false,
       "sleepRemainingSeconds": 0,
-      "stateHash": "386cdfcf09e028562e047a7423c92af35127d560d4e1a4137f9a9a6040ad3afc",
-      "lastSaveTimestamp": 1795957866584,
+      "stateHash": "7fb8aa4b10239bb5f18b6bb8148ec0f080a4ea90d0beee9144277b752b86ad69",
+      "lastSaveTimestamp": 1795957869765,
       "hasUnsavedActions": false,
       "lastDailyMissionsDate": "2026-11-29",
       "lastWeeklyMissionsWeek": "2026-W49",
@@ -3238,10 +3238,10 @@
       "isAwakened": false
     },
     "money": 8460,
-    "sparks": 1264,
+    "sparks": 1286,
     "level": 1,
     "rank": "#1 Neon Operative",
-    "lastSaveAt": 1795957866584
+    "lastSaveAt": 1795957869765
   },
   "qa_recruiter_e2e@neon.city": {
     "userId": "usr_6d0028a927ff78d2",
